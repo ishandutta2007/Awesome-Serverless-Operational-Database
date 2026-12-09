@@ -1,0 +1,207 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Awesome Serverless Operational Database - Curated list of auto-scaling Postgres, distributed SQL, and scale-to-zero databases">
+  <defs>
+    <!-- Gradients -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d1117"/>
+      <stop offset="50%" style="stop-color:#161b22"/>
+      <stop offset="100%" style="stop-color:#0d1117"/>
+    </linearGradient>
+    
+    <linearGradient id="titleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#58a6ff"/>
+      <stop offset="50%" style="stop-color:#a371f7"/>
+      <stop offset="100%" style="stop-color:#f78166"/>
+    </linearGradient>
+    
+    <linearGradient id="subtitleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#8b949e"/>
+      <stop offset="100%" style="stop-color:#58a6ff"/>
+    </linearGradient>
+    
+    <radialGradient id="glow1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:0.3"/>
+      <stop offset="100%" style="stop-color:#58a6ff;stop-opacity:0"/>
+    </radialGradient>
+    
+    <radialGradient id="glow2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#a371f7;stop-opacity:0.25"/>
+      <stop offset="100%" style="stop-color:#a371f7;stop-opacity:0"/>
+    </radialGradient>
+    
+    <radialGradient id="glow3" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#f78166;stop-opacity:0.2"/>
+      <stop offset="100%" style="stop-color:#f78166;stop-opacity:0"/>
+    </radialGradient>
+    
+    <!-- Animated grid pattern -->
+    <pattern id="gridPattern" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 0 60" fill="none" stroke="url(#gridStroke)" stroke-width="0.5" opacity="0.15">
+        <animate attributeName="opacity" values="0.1;0.2;0.1" dur="4s" repeatCount="indefinite"/>
+      </path>
+    </pattern>
+    
+    <linearGradient id="gridStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#58a6ff"/>
+      <stop offset="100%" style="stop-color:#a371f7"/>
+    </linearGradient>
+    
+    <!-- Floating particles -->
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="1" result="blur"/>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="300" fill="url(#bgGradient)"/>
+  
+  <!-- Animated grid background -->
+  <rect width="1200" height="300" fill="url(#gridPattern)" opacity="0.3">
+    <animateTransform attributeName="transform" type="translate" values="0,0;30,30;0,0" dur="20s" repeatCount="indefinite"/>
+  </rect>
+  
+  <!-- Glowing orbs (animated) -->
+  <circle cx="150" cy="80" r="120" fill="url(#glow1)" filter="url(#blur)">
+    <animate attributeName="cx" values="150;200;150" dur="8s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+    <animate attributeName="cy" values="80;50;80" dur="10s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+    <animate attributeName="r" values="120;150;120" dur="6s" repeatCount="indefinite"/>
+  </circle>
+  
+  <circle cx="1050" cy="220" r="100" fill="url(#glow2)" filter="url(#blur)">
+    <animate attributeName="cx" values="1050;1000;1050" dur="9s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+    <animate attributeName="cy" values="220;250;220" dur="11s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+    <animate attributeName="r" values="100;130;100" dur="7s" repeatCount="indefinite"/>
+  </circle>
+  
+  <circle cx="600" cy="150" r="80" fill="url(#glow3)" filter="url(#blur)">
+    <animate attributeName="cx" values="600;650;550;600" dur="12s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/>
+    <animate attributeName="cy" values="150;120;180;150" dur="14s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/>
+    <animate attributeName="r" values="80;110;80" dur="9s" repeatCount="indefinite"/>
+  </circle>
+  
+  <!-- Floating database icons (animated) -->
+  <g opacity="0.15" filter="url(#blur)">
+    <!-- Database cylinder 1 -->
+    <g transform="translate(100, 200)">
+      <animateTransform attributeName="transform" type="translate" values="100,200;120,180;80,210;100,200" dur="15s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/>
+      <ellipse cx="20" cy="0" rx="20" ry="6" fill="none" stroke="#58a6ff" stroke-width="1.5"/>
+      <path d="M0,0 L0,40" fill="none" stroke="#58a6ff" stroke-width="1.5"/>
+      <path d="M40,0 L40,40" fill="none" stroke="#58a6ff" stroke-width="1.5"/>
+      <ellipse cx="20" cy="40" rx="20" ry="6" fill="none" stroke="#58a6ff" stroke-width="1.5"/>
+      <ellipse cx="20" cy="40" rx="18" ry="5" fill="#0d1117"/>
+    </g>
+    
+    <!-- Database cylinder 2 -->
+    <g transform="translate(1100, 50)">
+      <animateTransform attributeName="transform" type="translate" values="1100,50;1080,70;1120,40;1100,50" dur="18s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/>
+      <ellipse cx="20" cy="0" rx="20" ry="6" fill="none" stroke="#a371f7" stroke-width="1.5"/>
+      <path d="M0,0 L0,40" fill="none" stroke="#a371f7" stroke-width="1.5"/>
+      <path d="M40,0 L40,40" fill="none" stroke="#a371f7" stroke-width="1.5"/>
+      <ellipse cx="20" cy="40" rx="20" ry="6" fill="none" stroke="#a371f7" stroke-width="1.5"/>
+      <ellipse cx="20" cy="40" rx="18" ry="5" fill="#0d1117"/>
+    </g>
+    
+    <!-- Scale icon -->
+    <g transform="translate(50, 50)">
+      <animateTransform attributeName="transform" type="translate" values="50,50;70,30;30,60;50,50" dur="12s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/>
+      <animateTransform attributeName="transform" type="rotate" values="0;15;-15;0" dur="6s" repeatCount="indefinite" additive="sum"/>
+      <path d="M20,0 L0,20 L40,20 Z" fill="none" stroke="#f78166" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M20,40 L0,20 L40,20 Z" fill="none" stroke="#f78166" stroke-width="2" stroke-linejoin="round"/>
+    </g>
+    
+    <!-- Arrow up/down (scale) -->
+    <g transform="translate(1150, 250)">
+      <animateTransform attributeName="transform" type="translate" values="1150,250;1130,270;1170,240;1150,250" dur="14s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/>
+      <path d="M10,20 L10,0 L0,10 L20,10 L20,0 L10,10" fill="#58a6ff" opacity="0.8"/>
+    </g>
+  </g>
+  
+  <!-- Floating particles -->
+  <g opacity="0.4">
+    <circle r="2" fill="#58a6ff">
+      <animateMotion path="M50,100 Q150,50 250,100 Q350,150 450,80" dur="20s" repeatCount="indefinite" rotate="auto"/>
+      <animate attributeName="opacity" values="0;0.6;0" dur="20s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="1;3;1" dur="20s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="1.5" fill="#a371f7">
+      <animateMotion path="M100,250 Q200,200 300,250 Q400,300 500,220" dur="25s" repeatCount="indefinite" rotate="auto"/>
+      <animate attributeName="opacity" values="0;0.5;0" dur="25s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="1;2.5;1" dur="25s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="2" fill="#f78166">
+      <animateMotion path="M800,80 Q900,120 1000,60 Q1100,20 1150,100" dur="18s" repeatCount="indefinite" rotate="auto"/>
+      <animate attributeName="opacity" values="0;0.4;0" dur="18s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="1;3;1" dur="18s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="1.5" fill="#58a6ff">
+      <animateMotion path="M300,200 Q400,150 500,200 Q600,250 700,180" dur="22s" repeatCount="indefinite" rotate="auto"/>
+      <animate attributeName="opacity" values="0;0.5;0" dur="22s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="1;2.5;1" dur="22s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="2" fill="#a371f7">
+      <animateMotion path="M600,50 Q700,100 800,50 Q900,0 950,80" dur="16s" repeatCount="indefinite" rotate="auto"/>
+      <animate attributeName="opacity" values="0;0.4;0" dur="16s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="1;3;1" dur="16s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  
+  <!-- Subtle animated lines (data flow) -->
+  <g stroke-width="1" stroke-linecap="round" opacity="0.12">
+    <line x1="0" y1="100" x2="1200" y2="100" stroke="#58a6ff">
+      <animate attributeName="stroke-dashoffset" values="0;1200" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.05;0.15;0.05" dur="10s" repeatCount="indefinite"/>
+    </line>
+    <line x1="0" y1="200" x2="1200" y2="200" stroke="#a371f7">
+      <animate attributeName="stroke-dashoffset" values="1200;0" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.05;0.15;0.05" dur="12s" repeatCount="indefinite"/>
+    </line>
+  </g>
+  
+  <!-- Title and Subtitle - IN FOREGROUND (high z-index via painting order) -->
+  <g font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif">
+    <!-- Title -->
+    <text x="600" y="135" text-anchor="middle" font-size="52" font-weight="800" fill="url(#titleGradient)" letter-spacing="-1px" paint-order="stroke fill" stroke="none">
+      Awesome Serverless Operational Database
+    </text>
+    
+    <!-- Subtitle -->
+    <text x="600" y="185" text-anchor="middle" font-size="20" font-weight="400" fill="url(#subtitleGradient)" letter-spacing="0.5px">
+      Curated list of auto-scaling Postgres, distributed SQL &amp; scale-to-zero databases
+    </text>
+    
+    <!-- Badge row -->
+    <g transform="translate(600, 225)">
+      <!-- Serverless badge -->
+      <g transform="translate(-200, 0)">
+        <rect x="-55" y="-12" width="110" height="24" rx="12" fill="#1f6feb" opacity="0.9"/>
+        <text x="0" y="4" text-anchor="middle" font-size="11" font-weight="600" fill="#ffffff">⚡ Serverless</text>
+        <animate attributeName="opacity" values="0.8;1;0.8" dur="3s" repeatCount="indefinite"/>
+      </g>
+      
+      <!-- Postgres badge -->
+      <g transform="translate(0, 0)">
+        <rect x="-50" y="-12" width="100" height="24" rx="12" fill="#336791" opacity="0.9"/>
+        <text x="0" y="4" text-anchor="middle" font-size="11" font-weight="600" fill="#ffffff">🐘 PostgreSQL</text>
+        <animate attributeName="opacity" values="0.8;1;0.8" dur="3s" repeatCount="indefinite" begin="0.5s"/>
+      </g>
+      
+      <!-- Distributed SQL badge -->
+      <g transform="translate(200, 0)">
+        <rect x="-65" y="-12" width="130" height="24" rx="12" fill="#a371f7" opacity="0.9"/>
+        <text x="0" y="4" text-anchor="middle" font-size="11" font-weight="600" fill="#ffffff">🌐 Distributed SQL</text>
+        <animate attributeName="opacity" values="0.8;1;0.8" dur="3s" repeatCount="indefinite" begin="1s"/>
+      </g>
+      
+      <!-- Scale to Zero badge -->
+      <g transform="translate(400, 0)">
+        <rect x="-60" y="-12" width="120" height="24" rx="12" fill="#238636" opacity="0.9"/>
+        <text x="0" y="4" text-anchor="middle" font-size="11" font-weight="600" fill="#ffffff">📉 Scale-to-Zero</text>
+        <animate attributeName="opacity" values="0.8;1;0.8" dur="3s" repeatCount="indefinite" begin="1.5s"/>
+      </g>
+    </g>
+  </g>
+  
+  <!-- Bottom accent line -->
+  <line x1="200" y1="275" x2="1000" y2="275" stroke="url(#titleGradient)" stroke-width="2" stroke-linecap="round" opacity="0.6">
+    <animate attributeName="stroke-dashoffset" values="0;800" dur="8s" repeatCount="indefinite"/>
+  </line>
+</svg>
