@@ -73,7 +73,7 @@ The **Serverless Operational Database** market is estimated at **$8–12B ARR (2
 
 ## Open-Source GitHub Projects 🌟
 
-| Repository | ⭐ Stars | License | Description |
+| Repository | ⭐ GitHub_Stars | License | Description |
 |------------|---------|---------|-------------|
 | **[postgres/postgres](https://github.com/postgres/postgres)** | [![Stars](https://img.shields.io/github/stars/postgres/postgres?style=social)](https://github.com/postgres/postgres/stargazers) 23,141 | PostgreSQL | The engine beneath nearly every Postgres-compatible serverless offering (Lakebase, Neon, Supabase, Crunchy Bridge, AlloyDB, Aurora). Self-hosting gives you the database but **not** the serverless orchestration layer. |
 | **[timescale/timescaledb](https://github.com/timescale/timescaledb)** | [![Stars](https://img.shields.io/github/stars/timescale/timescaledb?style=social)](https://github.com/timescale/timescaledb/stargazers) 23,941 | Apache-2.0 / TSL | Postgres extension for time-series: hypertables, continuous aggregates, compression. Tiger Cloud is the managed service. |
@@ -88,7 +88,7 @@ The **Serverless Operational Database** market is estimated at **$8–12B ARR (2
 | **[pgaudit/pgaudit](https://github.com/pgaudit/pgaudit)** | [![Stars](https://img.shields.io/github/stars/pgaudit/pgaudit?style=social)](https://github.com/pgaudit/pgaudit/stargazers) 1,200+ | PostgreSQL | Audit logging extension for Postgres (session/object audit). Required for compliance (SOC2, HIPAA). |
 | **[pigsty/pigsty](https://github.com/pigsty/pigsty)** | [![Stars](https://img.shields.io/github/stars/pigsty/pigsty?style=social)](https://github.com/pigsty/pigsty/stargazers) 8,500+ | Apache-2.0 | Batteries-included Postgres distribution: HA, pooling, monitoring, backup tooling. Not serverless but operational foundation for self-managed Postgres. |
 
-> **Sorting**: By **GitHub stars descending** (as of March 2026). Star badges link to each repo's stargazers page.
+> **Sorting**: By **GitHub_Stars descending** (as of March 2026). Stars_Badges link to each repo's stargazers page.
 
 ### Additional Strong Open-Source Options
 
